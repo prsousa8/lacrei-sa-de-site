@@ -7,7 +7,7 @@ Este projeto reproduz as interfaces essenciais da plataforma Lacrei Saúde, foca
 1. O projeto utiliza o ecossistema Web moderno com `styled-components` e `TypeScript`.
 2. Como se trata de um ambiente interativo, as dependências são gerenciadas via `importmaps`.
 3. Para rodar localmente (simulação):
-   - `npm install` (styled-components, lucide-react, @google/genai)
+   - `npm install` (styled-components, lucide-react)
    - `npm run dev`
 
 ## 🛠 Escolhas Técnicas
