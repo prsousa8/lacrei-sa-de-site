@@ -1,0 +1,7 @@
+{
+  "name": "Lacrei Saúde Clone",
+  "description": "Uma plataforma inclusiva conectando a comunidade LGBTQIAPN+ a profissionais de saúde qualificados e acolhedores.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
